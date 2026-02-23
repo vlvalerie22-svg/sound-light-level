@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="controls_if" id="}Q%Kv|PxA,Xn_H%V!%^=" disabled-reasons="pxt_automatic_disabled" x="-83" y="-153"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="s6%H,(i`oGv[In!eDR)d" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="7A3owhlYv1.7|?2)K5g:" disabled-reasons="pxt_automatic_disabled"><field name="OP">LT</field><value name="A"><shadow type="math_number" id="7UWEd@i~kPMCXR9W%Wy2" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="DT~KEmXmpr.Zf9eC5mfO" disabled-reasons="pxt_automatic_disabled"></block></value><value name="B"><shadow type="math_number" id="KKUtzF|G]-~[U1*8WjI+" disabled-reasons="pxt_automatic_disabled"><field name="NUM">60</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="[Sfs4XBU4aHytRU6b868" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="rW%!{ducfqOzWN$Q+^L$" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="My,uT#*E6p6)1zBpSadN" disabled-reasons="pxt_automatic_disabled"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="^O`k=!@%1$ekZ0iFj}4=" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="bxWLeBP?n-Gs5#)zl0=K" disabled-reasons="pxt_automatic_disabled"></block></value><value name="B"><shadow type="math_number" id="sw@W9dU*Kuu4N`PMJltZ" disabled-reasons="pxt_automatic_disabled"><field name="NUM">120</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="Ej`UVe3}9O5@ob:l1RZz" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="4csBADRP}fU03:1*f0IK" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field></block></statement></block><block type="pxt-on-start" id=")deH(@k1wfq]Sw-sK[nx" x="1041" y="-123"></block><block type="device_forever" id="-ZKnvetCMxN)WAJnNqJg" x="418" y="-61"><statement name="HANDLER"><block type="controls_if" id="qfs):l8kxvzahpy(n4aX"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="d]o0@Ld[}?-q1k0J(W$n" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="tBoI?[%:Zw8SV(/`@5cu"><field name="OP">LT</field><value name="A"><shadow type="math_number" id="a6sH!=FfZ~]fsR@T-Zs." disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="a%2ni^[yuQy_NQb~AeBN"></block></value><value name="B"><shadow type="math_number" id="^SP]-x+AByle{@z!q]C%"><field name="NUM">60</field></shadow></value></block></value><statement name="DO0"><block type="device_show_leds" id="l!Y#3K5Z-]~5ieE@H{1|"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field></block></statement><value name="IF1"><shadow type="logic_boolean" id="+c$]Z5fC(Bk1j~9Ax;iY" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="%PBFdWNaol+a%b5L=N[]"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="/^~.UM+C?C-M:#$su3:L" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_light_level" id="vg}.IFVB/inn*s%jZ{D8"></block></value><value name="B"><shadow type="math_number" id="z*-j@Ty]]}GU^~7![.)d"><field name="NUM">120</field></shadow></value></block></value><statement name="DO1"><block type="device_show_leds" id="#0FjL[,QxuMS~$/=#yJQ"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></statement><statement name="ELSE"><block type="device_show_leds" id="jx7h}DpIS{Uqm}Q:b7YV"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field></block></statement></block></statement></block><block type="controls_if" id="p!91a/+5.!i?oKStW[ss" disabled-reasons="pxt_automatic_disabled" x="922" y="26"><mutation elseif="1" else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="n=`SaBQyvi6o+qHE{Fce" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="]m6VC3y68}G,AxqMR7oJ" disabled-reasons="pxt_automatic_disabled"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="5(Dl}9]S$CE~hoj05M=l" disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_sound_level" id="(j8aP^|4hiOoRWECtu_m" disabled-reasons="pxt_automatic_disabled"></block></value><value name="B"><shadow type="math_number" id="AN:yVp=RXSA=NW1^o@9e" disabled-reasons="pxt_automatic_disabled"><field name="NUM">140</field></shadow></value></block></value><statement name="DO0"><block type="basic_show_icon" id="DPAQC!T~%dVt*kC2g3TM" disabled-reasons="pxt_automatic_disabled"><field name="i">IconNames.Angry</field></block></statement><value name="IF1"><shadow type="logic_boolean" id=",*dRlldKfnL+g(~Q1?aN" disabled-reasons="pxt_automatic_disabled"><field name="BOOL">FALSE</field></shadow><block type="logic_compare" id="SxWUVyxUkXpjXC0T)M%O" disabled-reasons="pxt_automatic_disabled"><field name="OP">GT</field><value name="A"><shadow type="math_number" id="`;]czCSn@Qq_O%xQ?4V," disabled-reasons="pxt_automatic_disabled"><field name="NUM">0</field></shadow><block type="device_get_sound_level" id="j%^890kw*Xy|FhvSA`Fn" disabled-reasons="pxt_automatic_disabled"></block></value><value name="B"><shadow type="math_number" id="OPc6E!^dXN(HS;3kwu|}" disabled-reasons="pxt_automatic_disabled"><field name="NUM">70</field></shadow></value></block></value><statement name="DO1"><block type="basic_show_icon" id="*`!=d{A|#tmQ%YHS[83f" disabled-reasons="pxt_automatic_disabled"><field name="i">IconNames.Asleep</field></block></statement><statement name="ELSE"><block type="basic_show_icon" id="!GI_*^5@nRI~io1:*Jyh" disabled-reasons="pxt_automatic_disabled"><field name="i">IconNames.Happy</field></block></statement></block></xml>
